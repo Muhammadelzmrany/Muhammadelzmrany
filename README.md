@@ -6,11 +6,15 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/muhammad-khaled1/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mohamedelzmrany3545@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=Muhammadelzmrany&label=Profile+views&color=2F81F7&style=for-the-badge" alt="Profile views" />
 </p>
 
 ## About me
 Data Science & AI graduate from Alexandria University (2026), based in Alexandria, Egypt. I build machine learning, computer vision and NLP projects in Python, plus a few full-stack apps.
+
+## Education
+**Alexandria University**, Data Science & AI (graduated 2026)
 
 ## Skills
 <p>
@@ -36,6 +40,15 @@ Data Science & AI graduate from Alexandria University (2026), based in Alexandri
 </p>
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Muhammadelzmrany&theme=github-dark&hide_border=true" alt="Streak" />
+</p>
+
+## Contribution snake
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Muhammadelzmrany/Muhammadelzmrany/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Muhammadelzmrany/Muhammadelzmrany/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Muhammadelzmrany/Muhammadelzmrany/output/github-snake.svg" />
+  </picture>
 </p>
 
 <p align="center">
