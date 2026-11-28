@@ -1,7 +1,7 @@
-<h1 align="center">Hi, I'm Mohamed Khalid 👋</h1>
+<h1 align="center">Hi, I'm Mohamed Khalid, Software Engineer 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Data+Science+%26+AI+Graduate;Machine+Learning+%7C+Deep+Learning;Computer+Vision+%7C+NLP;Open+to+junior+roles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Python+%26+Backend+Developer;Data+Science+%26+AI+Graduate;Machine+Learning+%7C+Deep+Learning;Computer+Vision+%7C+NLP;Open+to+junior+roles" alt="Typing SVG" />
 </p>
 
 <p align="center">
